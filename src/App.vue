@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import RedePontos from './components/RedePontos.vue'
 import ProjetoCard from './components/ProjetoCard.vue'
-import { perfil, suiteOdisseu, gruposProjetos, experiencias, marsupio, competencias } from './data/portfolio'
+import { perfil, suiteOdisseu, gruposProjetos, experiencias, formacoes, marsupio, competencias } from './data/portfolio'
 
 const ano = new Date().getFullYear()
 </script>
@@ -91,6 +91,16 @@ const ano = new Date().getFullYear()
           <p class="descricao">{{ e.descricao }}</p>
         </li>
       </ol>
+
+      <h3 class="formacao-titulo">Formação</h3>
+      <div class="grade dois formacao-grade">
+        <article v-for="f in formacoes" :key="f.instituicao" class="formacao-card">
+          <p class="periodo">{{ f.periodo }}</p>
+          <h4>{{ f.curso }}</h4>
+          <p class="organizacao">{{ f.instituicao }}</p>
+          <p class="descricao">{{ f.descricao }}</p>
+        </article>
+      </div>
     </section>
 
     <!-- Ensino: Projeto Marsúpio -->
@@ -216,8 +226,9 @@ h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); line-height: 1.05; letter-spacing: -
 h2 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 1rem; font-weight: 800; }
 .intro { color: var(--secundario); font-size: 1.08rem; line-height: 1.7; max-width: 46rem; margin: 0 0 2rem; }
 .grade { display: grid; gap: 1.25rem; }
-.grade.tres { grid-template-columns: repeat(3, 1fr); }
-.grade.dois { grid-template-columns: repeat(2, 1fr); }
+.grade > * { min-width: 0; }
+.grade.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grade.dois { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .esteira {
   display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: 0 0 2rem;
@@ -229,8 +240,9 @@ h2 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); letter-spacing: -0.02em; line-heig
 .esteira-aprovacao { color: var(--ciano-claro); border: 1.5px solid var(--ciano); border-radius: 999px; padding: .3rem .9rem; }
 
 /* Experiência */
-.linha-tempo { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
+.linha-tempo { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
 .linha-tempo li {
+  min-width: 0; overflow-wrap: break-word;
   background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio);
   padding: 1.5rem; backdrop-filter: blur(12px);
 }
@@ -239,6 +251,15 @@ h2 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); letter-spacing: -0.02em; line-heig
 .linha-tempo h3 { margin: 0; font-size: 1.3rem; }
 .organizacao { color: var(--ciano-claro); font-weight: 650; margin: .25rem 0 .7rem; }
 .descricao { color: var(--secundario); line-height: 1.65; margin: 0; }
+
+/* Formação: um card por instituição, sem empilhar conteúdo */
+.formacao-titulo { font-size: 1.45rem; margin: 2.5rem 0 1.1rem; letter-spacing: -0.01em; }
+.formacao-card {
+  min-width: 0; overflow-wrap: break-word;
+  background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio);
+  padding: 1.5rem; backdrop-filter: blur(12px);
+}
+.formacao-card h4 { margin: 0; font-size: 1.22rem; line-height: 1.35; }
 
 /* Ensino: Projeto Marsúpio */
 .marsupio {
@@ -275,10 +296,11 @@ footer { border-top: 1px solid var(--borda); padding: 1.6rem 1.25rem 2.2rem; tex
 footer p { margin: 0; }
 
 @media (max-width: 900px) {
-  .grade.tres { grid-template-columns: 1fr; }
+  .grade.tres { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
-  .grade.dois { grid-template-columns: 1fr; }
+  .grade.dois { grid-template-columns: minmax(0, 1fr); }
+  .linha-tempo li, .formacao-card, .grupo, .tema { padding: 1.2rem; }
   .marca-nome { display: none; }
   .nav nav a { padding-inline: .55rem; font-size: .93rem; }
 }

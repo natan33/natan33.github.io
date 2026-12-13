@@ -194,12 +194,27 @@ export const experiencias: Experiencia[] = [
     descricao:
       'Experiência recente de ensino em inclusão digital e autonomia tecnológica, detalhada na seção Ensino abaixo.',
   },
+]
+
+export interface Formacao {
+  curso: string
+  instituicao: string
+  periodo: string
+  descricao: string
+}
+
+export const formacoes: Formacao[] = [
   {
-    cargo: 'Formação',
-    organizacao: 'UniFatecie · SENAI',
-    periodo: '2024 · 2018–2019',
-    descricao:
-      'Graduação em Análise e Desenvolvimento de Sistemas (UniFatecie, 2024) e curso técnico em Desenvolvimento de Sistemas (SENAI).',
+    curso: 'Análise e Desenvolvimento de Sistemas',
+    instituicao: 'UniFatecie',
+    periodo: 'Graduação · concluída em 2024',
+    descricao: 'Formação superior em desenvolvimento de sistemas, base da atuação com backend, automações e integrações.',
+  },
+  {
+    curso: 'Técnico em Desenvolvimento de Sistemas',
+    instituicao: 'SENAI',
+    periodo: 'Curso técnico · 2018–2019',
+    descricao: 'Formação técnica em desenvolvimento de sistemas, início da trajetória na área de tecnologia.',
   },
 ]
 
