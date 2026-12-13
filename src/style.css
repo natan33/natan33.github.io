@@ -1,0 +1,49 @@
+/* Identidade: marinho profundo + ciano vivo (banner do LinkedIn de Natã).
+   Princípios de design inspirados nas Apple Human Interface Guidelines:
+   hierarquia tipográfica consistente, espaçamento generoso, materiais
+   translúcidos discretos, alvos >= 44px, contraste WCAG AA. */
+:root {
+  --fundo: #04122b;
+  --fundo-2: #071c42;
+  --superficie: rgba(13, 34, 74, 0.72);
+  --superficie-solida: #0a2149;
+  --borda: rgba(148, 197, 255, 0.18);
+  --texto: #ffffff;
+  --secundario: #b8cbe8;
+  --ciano: #22d3ee;
+  --ciano-claro: #a5f3fc;
+  --azul: #0b3b8f;
+  --raio: 16px;
+  --largura: 1120px;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1100px 520px at 85% -10%, rgba(11, 59, 143, 0.55), transparent 60%),
+    linear-gradient(180deg, var(--fundo-2), var(--fundo) 340px);
+  color: var(--texto);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--ciano); }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--ciano);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection { background: rgba(34, 211, 238, 0.35); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
