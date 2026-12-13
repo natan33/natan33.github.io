@@ -17,7 +17,8 @@ export const perfil = {
   disponibilidade: 'Disponível para projetos freelance',
   sobre:
     'Transformo processos manuais e repetitivos em automações e sistemas confiáveis com Python. ' +
-    'Trabalho com backend, RPA e integração de APIs para operações jurídicas e administrativas — ' +
+    'Trabalho com backend, RPA e integração de APIs para operações jurídicas e administrativas, ' +
+    'com Azure, AWS, Docker e CI/CD no GitHub Actions — ' +
     'e construo soluções de IA com agentes, LLM, RAG e MCP, sempre com segurança e aprovação humana onde importa.',
   linkedin: 'https://www.linkedin.com/in/nataassis',
   github: 'https://github.com/natan33',
@@ -115,7 +116,7 @@ export const experiencias: Experiencia[] = [
     organizacao: 'Projeto Marsúpio',
     periodo: 'ago — nov/2026 · Salvador-BA',
     descricao:
-      'Aulas de inclusão digital e autonomia tecnológica: inteligência artificial, Canva, Instagram, QR Codes/Pix e segurança da informação, com aplicação prática para pequenos negócios. Uma experiência recente e muito boa de ensino.',
+      'Experiência recente de ensino em inclusão digital e autonomia tecnológica, detalhada na seção Ensino abaixo.',
   },
   {
     cargo: 'Formação',
@@ -126,9 +127,47 @@ export const experiencias: Experiencia[] = [
   },
 ]
 
+export const marsupio = {
+  rotulo: 'Ensino · experiência recente',
+  titulo: 'Professor no Projeto Marsúpio',
+  periodo: 'ago — nov/2026 · Salvador-BA',
+  intro:
+    'Como Instrutor de Aprendizagem Digital (IA e Tecnologias Digitais), dei aulas de inclusão digital ' +
+    'com foco em autonomia tecnológica: usar a tecnologia no dia a dia, com confiança, e aplicar ' +
+    'esse conhecimento em pequenos negócios. Foi uma experiência muito boa — ensinar também ' +
+    'afina o jeito de construir sistemas pensando em quem vai usar.',
+  temas: [
+    {
+      titulo: 'Inclusão digital',
+      descricao: 'Primeiros passos e autonomia no uso de celular, computador e serviços digitais do dia a dia.',
+    },
+    {
+      titulo: 'Inteligência artificial',
+      descricao: 'O que a IA pode fazer na prática, com exemplos simples e uso responsável das ferramentas.',
+    },
+    {
+      titulo: 'Canva e Instagram',
+      descricao: 'Criação de artes e presença digital para divulgar produtos e serviços de pequenos negócios.',
+    },
+    {
+      titulo: 'QR Codes e Pix',
+      descricao: 'Pagamentos e recebimentos digitais com segurança, aplicados à rotina de quem vende.',
+    },
+    {
+      titulo: 'Segurança da informação',
+      descricao: 'Senhas, golpes comuns e cuidados básicos para proteger contas, dados e dinheiro.',
+    },
+    {
+      titulo: 'Feira de empreendedorismo',
+      descricao: 'Preparação prática para apresentar e vender na feira, juntando tudo o que foi aprendido.',
+    },
+  ],
+}
+
 export const competencias: { grupo: string; itens: string[] }[] = [
   { grupo: 'Backend & Automação', itens: ['Python', 'Flask', 'APIs REST', 'RPA', 'Selenium / SeleniumBase', 'SQLAlchemy'] },
-  { grupo: 'Dados & Infra', itens: ['PostgreSQL', 'Redis / Celery', 'Azure', 'Linux', 'GitHub Actions', 'pytest'] },
+  { grupo: 'Nuvem, DevOps & Automação', itens: ['Azure', 'AWS', 'Docker', 'CI/CD', 'GitHub Actions', 'Linux', 'Automações'] },
+  { grupo: 'Dados & Qualidade', itens: ['PostgreSQL', 'Redis / Celery', 'pytest'] },
   { grupo: 'Inteligência Artificial', itens: ['Agentes de IA', 'LLM', 'RAG', 'MCP', 'Pipelines de IA'] },
   { grupo: 'Front-end & Ensino', itens: ['Vue 3', 'TypeScript', 'Educação digital', 'Inclusão digital'] },
 ]

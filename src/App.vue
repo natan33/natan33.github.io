@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import RedePontos from './components/RedePontos.vue'
 import ProjetoCard from './components/ProjetoCard.vue'
-import { perfil, suiteOdisseu, outrosProjetos, experiencias, competencias } from './data/portfolio'
+import { perfil, suiteOdisseu, outrosProjetos, experiencias, marsupio, competencias } from './data/portfolio'
 
 const ano = new Date().getFullYear()
 </script>
@@ -18,6 +18,7 @@ const ano = new Date().getFullYear()
       <a href="#suite">Suíte Odisseu</a>
       <a href="#projetos">Projetos</a>
       <a href="#experiencia">Experiência</a>
+      <a href="#ensino">Ensino</a>
       <a href="#competencias">Competências</a>
       <a class="nav-cta" href="#contato">Contato</a>
     </nav>
@@ -89,11 +90,27 @@ const ano = new Date().getFullYear()
       </ol>
     </section>
 
+    <!-- Ensino: Projeto Marsúpio -->
+    <section id="ensino" class="secao">
+      <div class="marsupio">
+        <p class="rotulo">{{ marsupio.rotulo }}</p>
+        <h2>{{ marsupio.titulo }}</h2>
+        <p class="periodo">{{ marsupio.periodo }}</p>
+        <p class="intro">{{ marsupio.intro }}</p>
+        <div class="grade tres temas">
+          <article v-for="tema in marsupio.temas" :key="tema.titulo" class="tema">
+            <h3>{{ tema.titulo }}</h3>
+            <p>{{ tema.descricao }}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Competências -->
     <section id="competencias" class="secao">
       <p class="rotulo">Stack</p>
       <h2>Competências</h2>
-      <div class="grade dois">
+      <div class="grade competencias-grade">
         <article v-for="grupo in competencias" :key="grupo.grupo" class="grupo">
           <h3>{{ grupo.grupo }}</h3>
           <ul>
@@ -219,7 +236,26 @@ h2 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); letter-spacing: -0.02em; line-heig
 .organizacao { color: var(--ciano-claro); font-weight: 650; margin: .25rem 0 .7rem; }
 .descricao { color: var(--secundario); line-height: 1.65; margin: 0; }
 
+/* Ensino: Projeto Marsúpio */
+.marsupio {
+  border: 1px solid rgba(34,211,238,.45); border-radius: calc(var(--raio) + 6px);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  background: linear-gradient(155deg, rgba(11,59,143,.42), rgba(13,34,74,.55) 55%, var(--superficie));
+  backdrop-filter: blur(12px);
+}
+.marsupio h2 { margin-bottom: .4rem; }
+.marsupio .periodo { margin-bottom: 1rem; }
+.marsupio .intro { margin-bottom: 1.75rem; }
+.temas { gap: 1rem; }
+.tema {
+  background: rgba(4, 18, 43, 0.45); border: 1px solid var(--borda);
+  border-radius: var(--raio); padding: 1.25rem;
+}
+.tema h3 { margin: 0 0 .5rem; font-size: 1.08rem; color: var(--ciano-claro); }
+.tema p { margin: 0; color: var(--secundario); line-height: 1.6; }
+
 /* Competências */
+.competencias-grade { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 .grupo { background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio); padding: 1.5rem; backdrop-filter: blur(12px); }
 .grupo h3 { margin: 0 0 1rem; font-size: 1.15rem; }
 .grupo ul { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; }
