@@ -40,10 +40,6 @@ const ano = new Date().getFullYear()
             <a class="botao fantasma" href="#suite">Conhecer a suíte Odisseu</a>
           </div>
         </div>
-        <div class="hero-foto" aria-label="Espaço para foto de Natã Assis">
-          <span class="monograma-grande" aria-hidden="true">N<span>A</span></span>
-          <span class="foto-nota">Foto em breve</span>
-        </div>
       </div>
     </section>
 
@@ -150,7 +146,7 @@ const ano = new Date().getFullYear()
   background: linear-gradient(140deg, #071c42, var(--azul)); border: 1px solid rgba(34,211,238,.45);
   font-weight: 800; font-size: .95rem;
 }
-.monograma span, .monograma-grande span { color: var(--ciano); }
+.monograma span { color: var(--ciano); }
 .marca-nome strong { color: var(--ciano); }
 .nav nav { display: flex; align-items: center; gap: .25rem; flex-wrap: wrap; justify-content: flex-end; }
 .nav nav a {
@@ -165,9 +161,9 @@ const ano = new Date().getFullYear()
 .hero { position: relative; overflow: hidden; }
 .hero-conteudo {
   position: relative; max-width: var(--largura); margin: 0 auto;
-  padding: clamp(3rem, 9vw, 6.5rem) clamp(1.25rem, 4vw, 2.5rem);
-  display: grid; grid-template-columns: 1.5fr .8fr; gap: clamp(2rem, 6vw, 4.5rem); align-items: center;
+  padding: clamp(3.5rem, 10vw, 7.5rem) clamp(1.25rem, 4vw, 2.5rem);
 }
+.hero-texto { max-width: 54rem; }
 .capsula {
   display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 1.4rem;
   border: 1.5px solid var(--ciano); color: var(--ciano-claro); border-radius: 999px;
@@ -178,7 +174,7 @@ const ano = new Date().getFullYear()
 h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 .8rem; font-weight: 800; }
 .ciano { color: var(--ciano); }
 .titulo { font-size: clamp(1.15rem, 2.6vw, 1.45rem); font-weight: 650; margin: 0 0 1.1rem; }
-.sobre { color: var(--secundario); font-size: 1.08rem; line-height: 1.7; max-width: 38rem; margin: 0 0 1rem; }
+.sobre { color: var(--secundario); font-size: 1.08rem; line-height: 1.7; max-width: 44rem; margin: 0 0 1rem; }
 .local { color: var(--ciano-claro); font-weight: 600; margin: 0 0 1.8rem; }
 .acoes { display: flex; flex-wrap: wrap; gap: .8rem; }
 .acoes.centro { justify-content: center; }
@@ -193,16 +189,6 @@ h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); line-height: 1.05; letter-spacing: -
 .botao.primario { background: var(--ciano); border-color: var(--ciano); color: #04222b; }
 .botao.primario:hover { background: var(--ciano-claro); }
 .botao.fantasma { border-color: transparent; background: transparent; color: var(--ciano); }
-.hero-foto {
-  aspect-ratio: 4 / 5; border-radius: 28px; display: grid; place-items: center; align-content: center; gap: .8rem;
-  background: linear-gradient(160deg, rgba(11,59,143,.5), rgba(13,34,74,.35));
-  border: 1px solid rgba(34,211,238,.4);
-  box-shadow: 0 24px 60px rgba(2,10,30,.5), inset 0 1px 0 rgba(255,255,255,.14);
-  backdrop-filter: blur(12px);
-}
-.monograma-grande { font-size: clamp(4rem, 10vw, 6.5rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
-.foto-nota { color: var(--secundario); font-size: .9rem; }
-
 /* Seções */
 .secao { max-width: var(--largura); margin: 0 auto; padding: clamp(3rem, 8vw, 5.5rem) clamp(1.25rem, 4vw, 2.5rem) 0; scroll-margin-top: 84px; }
 .rotulo { color: var(--ciano); font-weight: 750; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; margin: 0 0 .6rem; }
@@ -247,8 +233,6 @@ footer p { margin: 0; }
 
 @media (max-width: 900px) {
   .grade.tres { grid-template-columns: 1fr; }
-  .hero-conteudo { grid-template-columns: 1fr; }
-  .hero-foto { max-width: 340px; }
 }
 @media (max-width: 640px) {
   .grade.dois { grid-template-columns: 1fr; }

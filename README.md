@@ -55,8 +55,6 @@ src/
 public/favicon.svg         monograma NA marinho/ciano
 ```
 
-Para trocar o monograma por foto: salve a imagem em `public/foto.jpg` e substitua o bloco `.hero-foto` em `src/App.vue` por uma `<img>` com texto alternativo.
-
 ## Conteúdo
 
 - **Suíte Odisseu**: [odisseu-jud-mcp](https://github.com/natan33/odisseu-jud-mcp) · [odisseu-rag](https://github.com/natan33/odisseu-rag) · [odisseu-agente](https://github.com/natan33/odisseu-agente-)
