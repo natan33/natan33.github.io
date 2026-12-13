@@ -22,6 +22,7 @@ export const perfil = {
     'e construo soluções de IA com agentes, LLM, RAG e MCP, sempre com segurança e aprovação humana onde importa.',
   linkedin: 'https://www.linkedin.com/in/nataassis',
   github: 'https://github.com/natan33',
+  github2: 'https://github.com/natanassis',
 }
 
 export const suiteOdisseu: Projeto[] = [
@@ -91,6 +92,81 @@ export const outrosProjetos: Projeto[] = [
     stack: ['Vue 3', 'TypeScript', 'Vite', 'GitHub Pages'],
     url: 'https://github.com/natan33',
     rotuloUrl: 'Ver no GitHub',
+  },
+]
+
+export const gruposProjetos: { grupo: string; projetos: Projeto[] }[] = [
+  { grupo: 'Sistemas e APIs', projetos: outrosProjetos },
+  {
+    grupo: 'Mais sistemas e APIs',
+    projetos: [
+      {
+        nome: 'juridico_api',
+        descricao: 'API de sistema jurídico em Flask seguindo Arquitetura Limpa: domínio, casos de uso e infraestrutura separados, com JWT e SQLAlchemy.',
+        detalhe: 'Regras de negócio independentes de framework e banco, pensadas para manutenção e testes.',
+        stack: ['Python', 'Flask', 'Clean Architecture', 'JWT', 'SQLAlchemy'],
+        url: 'https://github.com/natan33/juridico_api', rotuloUrl: 'Ver no GitHub',
+      },
+      {
+        nome: 'barberShop',
+        descricao: 'Sistema web para barbearia construído com Django, organizado em apps.',
+        detalhe: 'Projeto de sistema de gestão para negócio local, com estrutura clássica Django.',
+        stack: ['Python', 'Django'],
+        url: 'https://github.com/natan33/barberShop', rotuloUrl: 'Ver no GitHub',
+      },
+      {
+        nome: 'api-autores',
+        descricao: 'API de autores com autenticação JWT.',
+        detalhe: 'CRUD protegido por token, no segundo GitHub (natanassis).',
+        stack: ['Python', 'API REST', 'JWT'],
+        url: 'https://github.com/natanassis/api-autores', rotuloUrl: 'Ver no GitHub',
+      },
+      {
+        nome: 'oauth2-microsoft-flask',
+        descricao: 'Aplicação Flask com login OAuth2 via Microsoft (Azure AD): redirecionamento seguro com tokens e sessão protegida.',
+        detalhe: 'Integração de identidade corporativa Microsoft em aplicação Python.',
+        stack: ['Python', 'Flask', 'OAuth2', 'Azure AD', 'Flask-Login'],
+        url: 'https://github.com/natan33/oauth2-microsoft-flask', rotuloUrl: 'Ver no GitHub',
+      },
+    ],
+  },
+  {
+    grupo: 'Automações e bots',
+    projetos: [
+      {
+        nome: 'bot-telegram',
+        descricao: 'Bot de Telegram para pedidos de pizzaria.',
+        detalhe: 'Automação de atendimento e pedidos pelo Telegram.',
+        stack: ['Python', 'Telegram Bot'],
+        url: 'https://github.com/natan33/bot-telegram', rotuloUrl: 'Ver no GitHub',
+      },
+      {
+        nome: 'Dashboard de vendas — cachorro_quente_social',
+        descricao: 'Dashboard de vendas em Flask com contadores de vendas pagas/pendentes, filtros por data, status, produto e vendedor, e envio de relatório Excel por e-mail.',
+        detalhe: 'Front com Bootstrap 5 e DataTables, assets compilados com Vite.',
+        stack: ['Python', 'Flask', 'Bootstrap 5', 'DataTables', 'Vite'],
+        url: 'https://github.com/natan33/cachorro_quente_social', rotuloUrl: 'Ver no GitHub',
+      },
+    ],
+  },
+  {
+    grupo: 'Tutoriais e estudos publicados',
+    projetos: [
+      {
+        nome: 'Descomplicando Blob Azure',
+        descricao: 'Guia prático e classe Python para Azure Blob Storage: criar contêiner, enviar, listar e baixar arquivos.',
+        detalhe: 'Material de estudo publicado, citado também no LinkedIn.',
+        stack: ['Python', 'Azure Blob Storage'],
+        url: 'https://github.com/natan33/descomplicando-blob-azure', rotuloUrl: 'Ver no GitHub',
+      },
+      {
+        nome: 'Descomplicando Docker',
+        descricao: 'Tutorial de Docker em português claro: containers, comandos essenciais, métricas e logs.',
+        detalhe: 'Material de estudo publicado, citado também no LinkedIn.',
+        stack: ['Docker', 'Tutorial'],
+        url: 'https://github.com/natan33/descomplicando-docker-turtorial', rotuloUrl: 'Ver no GitHub',
+      },
+    ],
   },
 ]
 

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import RedePontos from './components/RedePontos.vue'
 import ProjetoCard from './components/ProjetoCard.vue'
-import { perfil, suiteOdisseu, outrosProjetos, experiencias, marsupio, competencias } from './data/portfolio'
+import { perfil, suiteOdisseu, gruposProjetos, experiencias, marsupio, competencias } from './data/portfolio'
 
 const ano = new Date().getFullYear()
 </script>
@@ -71,8 +71,11 @@ const ano = new Date().getFullYear()
     <section id="projetos" class="secao">
       <p class="rotulo">Portfólio</p>
       <h2>Outros projetos</h2>
-      <div class="grade dois">
-        <ProjetoCard v-for="p in outrosProjetos" :key="p.nome" :projeto="p" />
+      <div v-for="g in gruposProjetos" :key="g.grupo" class="grupo-projetos">
+        <h3 class="grupo-titulo">{{ g.grupo }}</h3>
+        <div class="grade dois">
+          <ProjetoCard v-for="p in g.projetos" :key="p.nome" :projeto="p" />
+        </div>
       </div>
     </section>
 
@@ -130,13 +133,14 @@ const ano = new Date().getFullYear()
       </p>
       <div class="acoes centro">
         <a class="botao primario" :href="perfil.linkedin" target="_blank" rel="noopener noreferrer">Falar no LinkedIn</a>
-        <a class="botao" :href="perfil.github" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
+        <a class="botao" :href="perfil.github" target="_blank" rel="noopener noreferrer">GitHub · natan33</a>
+        <a class="botao" :href="perfil.github2" target="_blank" rel="noopener noreferrer">GitHub · natanassis</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>© {{ ano }} Natã Assis · Salvador-BA · Feito com Vue 3 + TypeScript</p>
+    <p>© {{ ano }} Natã Assis · Salvador-BA · Feito com Vue 3 + TypeScript · <a :href="perfil.github" target="_blank" rel="noopener noreferrer">github.com/natan33</a> · <a :href="perfil.github2" target="_blank" rel="noopener noreferrer">github.com/natanassis</a></p>
   </footer>
 </template>
 
@@ -261,6 +265,9 @@ h2 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); letter-spacing: -0.02em; line-heig
 .grupo ul { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; }
 .grupo li { border: 1px solid rgba(34,211,238,.35); color: var(--ciano-claro); border-radius: 999px; padding: .35rem .85rem; font-size: .93rem; font-weight: 600; }
 
+.grupo-projetos { margin-top: 2.2rem; }
+.grupo-titulo { font-size: 1.25rem; margin: 0 0 1rem; color: var(--ciano-claro, #7dd3fc); }
+footer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .contato { text-align: center; padding-bottom: clamp(3.5rem, 8vw, 6rem); }
 .contato .intro { margin-inline: auto; }
 
