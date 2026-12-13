@@ -115,6 +115,13 @@ export const gruposProjetos: { grupo: string; projetos: Projeto[] }[] = [
         url: 'https://github.com/natan33/barberShop', rotuloUrl: 'Ver no GitHub',
       },
       {
+        nome: 'oauth2-microsoft-flask',
+        descricao: 'Tutorial Flask de login OAuth2/OIDC com Microsoft Entra ID usando MSAL e PKCE.',
+        detalhe: 'Configuração só por variáveis de ambiente, sessão segura e testes offline com mock.',
+        stack: ['Python', 'Flask', 'OAuth2', 'Microsoft Entra ID', 'MSAL'],
+        url: 'https://github.com/natan33/oauth2-microsoft-flask', rotuloUrl: 'Ver no GitHub',
+      },
+      {
         nome: 'api-autores',
         descricao: 'API de autores com autenticação JWT.',
         detalhe: 'CRUD protegido por token, no segundo GitHub (natanassis).',
