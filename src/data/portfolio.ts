@@ -121,13 +121,6 @@ export const gruposProjetos: { grupo: string; projetos: Projeto[] }[] = [
         stack: ['Python', 'API REST', 'JWT'],
         url: 'https://github.com/natanassis/api-autores', rotuloUrl: 'Ver no GitHub',
       },
-      {
-        nome: 'oauth2-microsoft-flask',
-        descricao: 'Aplicação Flask com login OAuth2 via Microsoft (Azure AD): redirecionamento seguro com tokens e sessão protegida.',
-        detalhe: 'Integração de identidade corporativa Microsoft em aplicação Python.',
-        stack: ['Python', 'Flask', 'OAuth2', 'Azure AD', 'Flask-Login'],
-        url: 'https://github.com/natan33/oauth2-microsoft-flask', rotuloUrl: 'Ver no GitHub',
-      },
     ],
   },
   {
