@@ -145,6 +145,8 @@ const ano = new Date().getFullYear()
         <a class="botao primario" :href="perfil.linkedin" target="_blank" rel="noopener noreferrer">Falar no LinkedIn</a>
         <a class="botao" :href="perfil.github" target="_blank" rel="noopener noreferrer">GitHub · natan33</a>
         <a class="botao" :href="perfil.github2" target="_blank" rel="noopener noreferrer">GitHub · natanassis</a>
+        <a class="botao" href="mailto:srassis2014@gmail.com">E-mail</a>
+        <a class="botao" href="/curriculo.pdf" download>Baixar currículo</a>
       </div>
     </section>
   </main>

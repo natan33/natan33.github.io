@@ -12,7 +12,7 @@ export const perfil = {
   nome: 'Natã',
   sobrenome: 'Assis',
   titulo: 'Desenvolvedor Python Pleno',
-  subtitulo: 'Backend, RPA e Integração de APIs',
+  subtitulo: 'Automatizo operações com Python: APIs, robôs e agentes de IA com aprovação humana.',
   local: 'Salvador-BA',
   disponibilidade: 'Disponível para projetos freelance',
   sobre:
