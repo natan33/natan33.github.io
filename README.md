@@ -38,8 +38,8 @@ O destino pensado é o repositório **`natan33.github.io`**, que publica na raiz
 
 1. Crie o repositório público `natan33.github.io` (vazio, sem README).
 2. Suba este projeto para a branch `main`.
-3. Em **Settings → Pages**, escolha **Source: GitHub Actions**.
-4. O workflow `.github/workflows/deploy.yml` builda e publica a cada push na `main`. (Se ele não subir junto pelo app/conector, adicione o arquivo manualmente pela web do GitHub.)
+3. Em **Settings → Pages → Build and deployment**, escolha **Source: GitHub Actions**. ⚠️ Não use "Deploy from a branch": nesse modo o Pages publica o `index.html` fonte da raiz (que só referencia `/src/main.ts`), o navegador não executa TypeScript/Vue e o site fica **em branco**, mesmo com o workflow `deploy-pages` passando — o job `pages-build-deployment` sobrescreve o deploy. Se esse job aparecer nas Actions, a fonte ainda está na branch.
+4. O workflow `.github/workflows/deploy.yml` builda (`npm ci` + `npm run build`, vite-ssg) e publica `dist/` a cada push na `main`. (Se ele não subir junto pelo app/conector, adicione o arquivo manualmente pela web do GitHub.)
 5. O site fica em https://natan33.github.io/
 
 ## Estrutura
